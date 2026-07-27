@@ -15,7 +15,7 @@ from shapely.geometry import Polygon
 # CONFIGURACIÓN
 # =========================
 
-IFC_PATH = r"C:\Users\Sofia\OneDrive - Universidade de Vigo\TRABAJO\ARTICULO 2 PUENTE A CORUNA\DETERIORATION MAP GPR\bridge_with_gpr_defect.ifc"
+IFC_PATH = r"xxx.ifc"
 CELL_SIZE = 0.25  # metros
 CSV_OUTPUT = "matriz_dano.csv"
 OUTPUT_IFC = "IFC_Damage_Analysis.ifc"
