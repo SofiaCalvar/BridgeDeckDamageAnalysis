@@ -68,4 +68,4 @@ Special thanks to the people who contributed to the context and development of t
 * [Jesús Balado](https://orcid.org/0000-0002-3758-3102) - Concept developer
 
 ## Funding and Resources
-This work has received financial support by the OVERSIGHT project (PID2022-138526OB-I00), funded by MICIU/AEI/10.13039/501100011033/FEDER, UE. S. Calvar and M. Solla acknowledge the financial support provided by the RADAR-EYE project (CNS2024-154766) funded by MICIU/AEI/10.13039/501100011033.  J. Balado acknowledges the grant RYC2022-038100-I funded by MICIU/AEI/10.13039/501100011033 and by ESF +. The authors would like to thank Alex Novo from Screening Eagle for providing the GPR data acquired with PROCEQ GS9000.
+This work has received financial support by the OVERSIGHT project (PID2022-138526OB-I00), funded by MICIU/AEI/10.13039/501100011033/FEDER, UE. S. Calvar and M. Solla acknowledge the financial support provided by the RADAR-EYE project (CNS2024-154766) funded by MICIU/AEI/10.13039/501100011033. J. Balado acknowledges the grant RYC2022-038100-I funded by MICIU/AEI/10.13039/501100011033 and by ESF +.
